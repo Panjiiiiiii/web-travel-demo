@@ -117,8 +117,10 @@ export function BookingForm({ routes, defaultRoute = "" }: { routes: RouteOption
       return;
     }
     const url = waLink(buildMessage(values, route));
-    const win = window.open(url, "_blank", "noopener,noreferrer");
-    if (!win) window.location.href = url;
+    // Open WhatsApp in a new tab; fall back to same-tab navigation if a popup blocker interferes.
+    const win = window.open(url, "_blank");
+    if (win) win.opener = null;
+    else window.location.assign(url);
     setSent(true);
   }
 

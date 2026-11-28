@@ -15,7 +15,7 @@ export function Section({
 }) {
   const headingId = id ? `${id}-judul` : undefined;
   return (
-    <section id={id} aria-labelledby={headingId} className={`mx-auto max-w-6xl px-4 py-10 md:py-14 ${className}`}>
+    <section id={id} aria-labelledby={headingId} className={`mx-auto max-w-6xl scroll-mt-20 px-4 py-10 md:py-14 ${className}`}>
       <h2 id={headingId} className="text-2xl font-bold tracking-tight md:text-3xl">
         {title}
       </h2>

@@ -10,11 +10,11 @@ import { ArrowIcon, ClockIcon, SeatIcon } from "./icons";
 const CARD = "group flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] bg-white shadow-sm ring-1 ring-black/5 transition hover:shadow-md";
 const SIZES = "(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw";
 
-export function RouteCard({ route, headingLevel = 3 }: { route: Route; headingLevel?: 2 | 3 }) {
+export function RouteCard({ route, headingLevel = 3, priority = false }: { route: Route; headingLevel?: 2 | 3; priority?: boolean }) {
   const H = headingLevel === 2 ? "h2" : "h3";
   return (
     <article className={`${CARD} relative`}>
-      <PlaceholderImage alt={`Mobil travel rute ${routeName(route)}`} label={route.imageLabel} tone="sunset" sizes={SIZES} className="rounded-none" />
+      <PlaceholderImage alt={`Mobil travel rute ${routeName(route)}`} label={route.imageLabel} tone="sunset" sizes={SIZES} priority={priority} className="rounded-none" />
       <div className="flex flex-1 flex-col p-5">
         <H className="text-lg font-bold">
           <Link href={`/travel-reguler/${route.slug}`} className="after:absolute after:inset-0 focus:outline-none">
@@ -36,12 +36,12 @@ export function RouteCard({ route, headingLevel = 3 }: { route: Route; headingLe
   );
 }
 
-export function TripCard({ trip, headingLevel = 3 }: { trip: Trip; headingLevel?: 2 | 3 }) {
+export function TripCard({ trip, headingLevel = 3, priority = false }: { trip: Trip; headingLevel?: 2 | 3; priority?: boolean }) {
   const H = headingLevel === 2 ? "h2" : "h3";
   const low = trip.seatsLeft <= 5;
   return (
     <article className={`${CARD} relative`}>
-      <PlaceholderImage alt={trip.name} label={trip.imageLabel} tone="sea" sizes={SIZES} className="rounded-none" />
+      <PlaceholderImage alt={trip.name} label={trip.imageLabel} tone="sea" sizes={SIZES} priority={priority} className="rounded-none" />
       <div className="flex flex-1 flex-col p-5">
         <p className="text-sm font-medium text-muted">{formatRentangTanggal(trip.startDate, trip.endDate)}</p>
         <H className="mt-1 text-lg font-bold">
@@ -60,11 +60,11 @@ export function TripCard({ trip, headingLevel = 3 }: { trip: Trip; headingLevel?
   );
 }
 
-export function PostCard({ post, headingLevel = 3 }: { post: Post; headingLevel?: 2 | 3 }) {
+export function PostCard({ post, headingLevel = 3, priority = false }: { post: Post; headingLevel?: 2 | 3; priority?: boolean }) {
   const H = headingLevel === 2 ? "h2" : "h3";
   return (
     <article className={`${CARD} relative`}>
-      <PlaceholderImage alt={post.title} label={post.imageLabel} tone="forest" sizes={SIZES} className="rounded-none" />
+      <PlaceholderImage alt={post.title} label={post.imageLabel} tone="forest" sizes={SIZES} priority={priority} className="rounded-none" />
       <div className="flex flex-1 flex-col p-5">
         <p className="text-sm text-muted">
           <time dateTime={post.datePublished}>{formatTanggal(post.datePublished)}</time> · {post.readingMinutes} menit baca
