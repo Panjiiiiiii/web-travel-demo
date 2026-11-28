@@ -14,7 +14,7 @@ const postalAddress = {
   addressCountry: site.address.country,
 };
 
-const areaServed = site.areaServed.map((name) => ({ "@type": "City", name }));
+const areaServed = site.areaServed.map((name) => ({ "@type": "AdministrativeArea", name }));
 
 /** Full TravelAgency (a LocalBusiness subtype) for the home page. */
 export function travelAgencySchema() {
@@ -132,7 +132,7 @@ export function serviceSchema({ name, description, serviceType, path, areaServed
     serviceType,
     url: absoluteUrl(path),
     provider: providerRef(),
-    areaServed: (areas ?? site.areaServed).map((n) => ({ "@type": "City", name: n })),
+    areaServed: (areas ?? site.areaServed).map((n) => ({ "@type": "AdministrativeArea", name: n })),
     offers,
   };
 }
@@ -161,8 +161,8 @@ export function articleSchema({ headline, description, path, image, datePublishe
     author: { "@type": "Organization", name: author, url: absoluteUrl("/") },
     publisher: {
       "@type": "Organization",
-      "@id": ORG_ID,
       name: site.name,
+      url: absoluteUrl("/"),
       logo: { "@type": "ImageObject", url: absoluteUrl("/logo.png") },
     },
   };

@@ -199,7 +199,7 @@ export function BookingForm({ routes, defaultRoute = "" }: { routes: RouteOption
             "Harga per orang, sudah termasuk jemput dan antar sampai alamat."
           )}
         </p>
-        <button type="submit" className="mt-3 inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-2xl bg-wa px-6 text-lg font-semibold text-white transition hover:brightness-110 active:scale-[.98]">
+        <button type="submit" className="mt-3 inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-2xl bg-wa px-4 text-base font-semibold text-white md:text-lg transition hover:brightness-110 active:scale-[.98]">
           <WhatsAppIcon /> Kirim Pesanan via WhatsApp
         </button>
         <p className="mt-2 text-sm text-muted" role="status">

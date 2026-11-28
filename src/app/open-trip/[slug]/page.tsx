@@ -53,7 +53,7 @@ export default async function TripPage({ params }: PageProps<"/open-trip/[slug]"
           description: trip.seoDescription,
           serviceType: "Open trip wisata",
           path,
-          areaServed: ["Malang", trip.destination],
+          areaServed: ["Malang", "Jawa Timur"],
           offers: offer({
             name: `${trip.name} – ${dates}`,
             price: trip.pricePerPerson,

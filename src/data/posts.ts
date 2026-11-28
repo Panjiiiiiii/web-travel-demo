@@ -99,7 +99,7 @@ export const posts: Post[] = [
     title: "Panduan Sewa Mobil Carter untuk Rombongan dari Malang",
     seoTitle: "Panduan Carter Mobil Rombongan",
     description:
-      "Cara memilih mobil carter yang pas untuk rombongan dari Malang: Innova, Hiace, atau Elf, cara menghitung biaya, dan hal yang perlu disepakati sebelum berangkat.",
+      "Cara memilih mobil carter untuk rombongan dari Malang: Innova, Hiace, atau Elf, menghitung biaya, dan hal yang perlu disepakati sebelum berangkat.",
     excerpt:
       "Innova, Hiace, atau Elf? Panduan memilih mobil carter sesuai jumlah peserta, menghitung biaya total, dan menyusun rencana perjalanan rombongan.",
     datePublished: "2026-10-19",

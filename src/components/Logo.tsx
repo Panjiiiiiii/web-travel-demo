@@ -1,12 +1,11 @@
 import Link from "next/link";
-import { site } from "@/data/site";
 
 export function Logo({ inverted = false }: { inverted?: boolean }) {
   return (
-    <Link href="/" className="flex min-h-[48px] items-center gap-2.5" aria-label={`${site.name} – ke beranda`}>
+    <Link href="/" className="flex min-h-[48px] items-center gap-2.5">
       <span
         aria-hidden="true"
-        className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand text-base font-extrabold tracking-tight text-dark"
+        className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand text-xl font-extrabold tracking-tight text-dark"
       >
         MJ
       </span>
