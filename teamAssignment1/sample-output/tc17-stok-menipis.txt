@@ -1,0 +1,152 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 2
+
+--- PRODUK STOK MENIPIS ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P003  | Roti Tawar Gandum          | Makanan         |     Rp 18.000 |    8* |       0 |
+| P005  | Minyak Goreng 2 L          | Makanan         |     Rp 38.000 |    6* |       0 |
+| P009  | Susu UHT 1 L               | Minuman         |     Rp 19.500 |    5* |       0 |
+| P013  | Pembersih Lantai 1 L       | Alat Kebersihan |     Rp 22.000 |    3* |       0 |
+| P016  | Kabel Roll 5 m             | Elektronik      |     Rp 85.000 |    9* |       0 |
+| P017  | Rice Cooker 1,8 L          | Elektronik      |    Rp 350.000 |    7* |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 6   (* = stok menipis, < 10 unit)
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P014
+  Sapu Ijuk | Rp 35.000 | stok: 15 | di keranjang: 0
+Masukkan jumlah: 6
+  + Sapu Ijuk x6 ditambahkan (total di keranjang: 6)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Sapu Ijuk                  |    6 |    Rp 35.000 |    Rp 210.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 210.000
+                                              Diskon :    -Rp 10.500
+                                               TOTAL :    Rp 199.500
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 199.500
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 300000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Sapu Ijuk
+  6 x Rp 35.000                       Rp 210.000
+------------------------------------------------
+Subtotal                              Rp 210.000
+Diskon                                -Rp 10.500
+TOTAL                                 Rp 199.500
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 300.000
+Kembalian   : Rp 100.500
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 2
+
+--- PRODUK STOK MENIPIS ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P003  | Roti Tawar Gandum          | Makanan         |     Rp 18.000 |    8* |       0 |
+| P005  | Minyak Goreng 2 L          | Makanan         |     Rp 38.000 |    6* |       0 |
+| P009  | Susu UHT 1 L               | Minuman         |     Rp 19.500 |    5* |       0 |
+| P013  | Pembersih Lantai 1 L       | Alat Kebersihan |     Rp 22.000 |    3* |       0 |
+| P014  | Sapu Ijuk                  | Alat Kebersihan |     Rp 35.000 |    9* |       6 |
+| P016  | Kabel Roll 5 m             | Elektronik      |     Rp 85.000 |    9* |       0 |
+| P017  | Rice Cooker 1,8 L          | Elektronik      |    Rp 350.000 |    7* |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 7   (* = stok menipis, < 10 unit)
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

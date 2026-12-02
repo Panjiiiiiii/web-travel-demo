@@ -1,0 +1,62 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 1
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 2
+Masukkan kata kunci nama produk: SUSU
+
+--- HASIL PENCARIAN: "SUSU" ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P009  | Susu UHT 1 L               | Minuman         |     Rp 19.500 |    5* |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 1   (* = stok menipis, < 10 unit)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 2
+Masukkan kata kunci nama produk: xyz
+
+--- HASIL PENCARIAN: "xyz" ---
+  (Tidak ada produk yang cocok.)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

@@ -1,0 +1,80 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P017
+  Rice Cooker 1,8 L | Rp 350.000 | stok: 7 | di keranjang: 0
+Masukkan jumlah: 1
+  + Rice Cooker 1,8 L x1 ditambahkan (total di keranjang: 1)
+Masukkan ID produk: P018
+  Kipas Angin Meja | Rp 225.000 | stok: 12 | di keranjang: 0
+Masukkan jumlah: 1
+  + Kipas Angin Meja x1 ditambahkan (total di keranjang: 1)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Rice Cooker 1,8 L          |    1 |   Rp 350.000 |    Rp 350.000 |
+| 2   | Kipas Angin Meja           |    1 |   Rp 225.000 |    Rp 225.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 575.000
+                                              Diskon :    -Rp 57.500
+                                               TOTAL :    Rp 517.500
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 517.500
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 600000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Rice Cooker 1,8 L
+  1 x Rp 350.000                      Rp 350.000
+Kipas Angin Meja
+  1 x Rp 225.000                      Rp 225.000
+------------------------------------------------
+Subtotal                              Rp 575.000
+Diskon                                -Rp 57.500
+TOTAL                                 Rp 517.500
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 600.000
+Kembalian   : Rp 82.500
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

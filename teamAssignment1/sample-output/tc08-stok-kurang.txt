@@ -1,0 +1,50 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P009
+  Susu UHT 1 L | Rp 19.500 | stok: 5 | di keranjang: 0
+Masukkan jumlah: 3
+  + Susu UHT 1 L x3 ditambahkan (total di keranjang: 3)
+Masukkan ID produk: P009
+  Susu UHT 1 L | Rp 19.500 | stok: 5 | di keranjang: 3
+Masukkan jumlah: 3
+  [!] Stok Susu UHT 1 L tidak cukup. Diminta: 6, tersedia: 5.
+Masukkan ID produk: P013
+  Pembersih Lantai 1 L | Rp 22.000 | stok: 3 | di keranjang: 0
+Masukkan jumlah: 10
+  [!] Stok Pembersih Lantai 1 L tidak cukup. Diminta: 10, tersedia: 3.
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Susu UHT 1 L               |    3 |    Rp 19.500 |     Rp 58.500 |
+----------------------------------------------------------------------
+                                            Subtotal :     Rp 58.500
+                                              Diskon :          Rp 0
+                                               TOTAL :     Rp 58.500
+Lanjutkan ke pembayaran? (y/n): n
+Transaksi dibatalkan. Stok produk tidak berubah.
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

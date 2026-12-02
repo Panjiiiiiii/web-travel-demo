@@ -1,0 +1,73 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P018
+  Kipas Angin Meja | Rp 225.000 | stok: 12 | di keranjang: 0
+Masukkan jumlah: 1
+  + Kipas Angin Meja x1 ditambahkan (total di keranjang: 1)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Kipas Angin Meja           |    1 |   Rp 225.000 |    Rp 225.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 225.000
+                                              Diskon :    -Rp 11.250
+                                               TOTAL :    Rp 213.750
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 213.750
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 250000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Kipas Angin Meja
+  1 x Rp 225.000                      Rp 225.000
+------------------------------------------------
+Subtotal                              Rp 225.000
+Diskon                                -Rp 11.250
+TOTAL                                 Rp 213.750
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 250.000
+Kembalian   : Rp 36.250
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

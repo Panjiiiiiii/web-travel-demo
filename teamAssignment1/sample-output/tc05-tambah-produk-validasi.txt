@@ -1,0 +1,89 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 1
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 4
+
+--- TAMBAH PRODUK BARU ---
+ID produk otomatis: P019
+Masukkan nama produk: Kecap Manis 600 ml
+Daftar kategori:
+  1. Makanan
+  2. Minuman
+  3. Alat Kebersihan
+  4. Elektronik
+Pilih nomor kategori (1-4): 1
+Masukkan harga produk (Rp): -5000
+  [!] Nilai harus lebih dari 0 (tidak boleh nol/negatif).
+Masukkan harga produk (Rp): 0
+  [!] Nilai harus lebih dari 0 (tidak boleh nol/negatif).
+Masukkan harga produk (Rp): 21000
+Masukkan stok awal: abc
+  [!] Input harus berupa angka bulat. Silakan coba lagi.
+Masukkan stok awal: -3
+  [!] Nilai harus lebih dari 0 (tidak boleh nol/negatif).
+Masukkan stok awal: 15
+Produk berhasil ditambahkan: P019 - Kecap Manis 600 ml [Makanan] Rp 21.000 | stok: 15 | terjual: 0
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 3
+Daftar kategori:
+  1. Makanan
+  2. Minuman
+  3. Alat Kebersihan
+  4. Elektronik
+Pilih nomor kategori (1-4): 1
+
+--- PRODUK KATEGORI MAKANAN ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P001  | Beras Premium 5 kg         | Makanan         |     Rp 75.000 |   40  |       0 |
+| P002  | Mi Instan Goreng           | Makanan         |      Rp 3.500 |  120  |       0 |
+| P003  | Roti Tawar Gandum          | Makanan         |     Rp 18.000 |    8* |       0 |
+| P004  | Gula Pasir 1 kg            | Makanan         |     Rp 17.500 |   50  |       0 |
+| P005  | Minyak Goreng 2 L          | Makanan         |     Rp 38.000 |    6* |       0 |
+| P019  | Kecap Manis 600 ml         | Makanan         |     Rp 21.000 |   15  |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 6   (* = stok menipis, < 10 unit)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

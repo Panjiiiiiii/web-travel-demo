@@ -1,0 +1,195 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 4
+
+--- RIWAYAT SEMUA TRANSAKSI ---
+  (Belum ada transaksi.)
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P002
+  Mi Instan Goreng | Rp 3.500 | stok: 120 | di keranjang: 0
+Masukkan jumlah: 1
+  + Mi Instan Goreng x1 ditambahkan (total di keranjang: 1)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Mi Instan Goreng           |    1 |     Rp 3.500 |      Rp 3.500 |
+----------------------------------------------------------------------
+                                            Subtotal :      Rp 3.500
+                                              Diskon :          Rp 0
+                                               TOTAL :      Rp 3.500
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 3.500
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 5000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Mi Instan Goreng
+  1 x Rp 3.500                          Rp 3.500
+------------------------------------------------
+Subtotal                                Rp 3.500
+Diskon                                      Rp 0
+TOTAL                                   Rp 3.500
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 5.000
+Kembalian   : Rp 1.500
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P007
+  Teh Botol 450 ml | Rp 6.000 | stok: 90 | di keranjang: 0
+Masukkan jumlah: 2
+  + Teh Botol 450 ml x2 ditambahkan (total di keranjang: 2)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0002) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Teh Botol 450 ml           |    2 |     Rp 6.000 |     Rp 12.000 |
+----------------------------------------------------------------------
+                                            Subtotal :     Rp 12.000
+                                              Diskon :          Rp 0
+                                               TOTAL :     Rp 12.000
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 12.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 2
+Masukkan nama bank: BRI
+Masukkan nomor referensi transfer: REF-777
+Pembayaran berhasil! Transaksi TRX-0002 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0002
+Tanggal       : 02-12-2026 14:24:46
+------------------------------------------------
+Teh Botol 450 ml
+  2 x Rp 6.000                         Rp 12.000
+------------------------------------------------
+Subtotal                               Rp 12.000
+Diskon                                      Rp 0
+TOTAL                                  Rp 12.000
+------------------------------------------------
+Metode Bayar: Transfer
+Bank        : BRI
+No. Ref     : REF-777
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 4
+
+--- RIWAYAT SEMUA TRANSAKSI ---
+  TRX-0001 | 02-12-2026 14:24:45 |   1 item | Total      Rp 3.500 | Tunai
+  TRX-0002 | 02-12-2026 14:24:46 |   2 item | Total     Rp 12.000 | Transfer
+  Total: 2 transaksi
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

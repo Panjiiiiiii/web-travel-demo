@@ -1,0 +1,36 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): abc
+  [!] Input harus berupa angka bulat. Silakan coba lagi.
+Pilih menu (0-3): 9
+  [!] Pilihan harus di antara 0 sampai 3.
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): x
+  [!] Input harus berupa angka bulat. Silakan coba lagi.
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

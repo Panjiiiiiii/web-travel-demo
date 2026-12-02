@@ -1,0 +1,82 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P002
+  Mi Instan Goreng | Rp 3.500 | stok: 120 | di keranjang: 0
+Masukkan jumlah: 10
+  + Mi Instan Goreng x10 ditambahkan (total di keranjang: 10)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Mi Instan Goreng           |   10 |     Rp 3.500 |     Rp 35.000 |
+----------------------------------------------------------------------
+                                            Subtotal :     Rp 35.000
+                                              Diskon :          Rp 0
+                                               TOTAL :     Rp 35.000
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 35.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 20000
+  [!] Pembayaran gagal: Uang tunai kurang Rp 15.000. Total tagihan Rp 35.000.
+Ulangi pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 35.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 50000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:44
+------------------------------------------------
+Mi Instan Goreng
+  10 x Rp 3.500                        Rp 35.000
+------------------------------------------------
+Subtotal                               Rp 35.000
+Diskon                                      Rp 0
+TOTAL                                  Rp 35.000
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 50.000
+Kembalian   : Rp 15.000
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

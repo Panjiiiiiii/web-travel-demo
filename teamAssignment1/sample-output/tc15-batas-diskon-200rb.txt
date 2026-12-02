@@ -1,0 +1,73 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P006
+  Air Mineral 600 ml | Rp 4.000 | stok: 200 | di keranjang: 0
+Masukkan jumlah: 50
+  + Air Mineral 600 ml x50 ditambahkan (total di keranjang: 50)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Air Mineral 600 ml         |   50 |     Rp 4.000 |    Rp 200.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 200.000
+                                              Diskon :    -Rp 10.000
+                                               TOTAL :    Rp 190.000
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 190.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 190000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Air Mineral 600 ml
+  50 x Rp 4.000                       Rp 200.000
+------------------------------------------------
+Subtotal                              Rp 200.000
+Diskon                                -Rp 10.000
+TOTAL                                 Rp 190.000
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 190.000
+Kembalian   : Rp 0
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

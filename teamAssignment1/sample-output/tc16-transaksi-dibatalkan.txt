@@ -1,0 +1,79 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P001
+  Beras Premium 5 kg | Rp 75.000 | stok: 40 | di keranjang: 0
+Masukkan jumlah: 2
+  + Beras Premium 5 kg x2 ditambahkan (total di keranjang: 2)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Beras Premium 5 kg         |    2 |    Rp 75.000 |    Rp 150.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 150.000
+                                              Diskon :          Rp 0
+                                               TOTAL :    Rp 150.000
+Lanjutkan ke pembayaran? (y/n): n
+Transaksi dibatalkan. Stok produk tidak berubah.
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 1
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 2
+Masukkan kata kunci nama produk: Beras
+
+--- HASIL PENCARIAN: "Beras" ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P001  | Beras Premium 5 kg         | Makanan         |     Rp 75.000 |   40  |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 1   (* = stok menipis, < 10 unit)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

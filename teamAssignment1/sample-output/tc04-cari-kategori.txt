@@ -1,0 +1,86 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 1
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 3
+Daftar kategori:
+  1. Makanan
+  2. Minuman
+  3. Alat Kebersihan
+  4. Elektronik
+Pilih nomor kategori (1-4): 4
+
+--- PRODUK KATEGORI ELEKTRONIK ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P015  | Lampu LED 12 W             | Elektronik      |     Rp 45.000 |   25  |       0 |
+| P016  | Kabel Roll 5 m             | Elektronik      |     Rp 85.000 |    9* |       0 |
+| P017  | Rice Cooker 1,8 L          | Elektronik      |    Rp 350.000 |    7* |       0 |
+| P018  | Kipas Angin Meja           | Elektronik      |    Rp 225.000 |   12  |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 4   (* = stok menipis, < 10 unit)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 3
+Daftar kategori:
+  1. Makanan
+  2. Minuman
+  3. Alat Kebersihan
+  4. Elektronik
+Pilih nomor kategori (1-4): 7
+  [!] Pilihan harus di antara 1 sampai 4.
+Pilih nomor kategori (1-4): 2
+
+--- PRODUK KATEGORI MINUMAN ---
+--------------------------------------------------------------------------------------
+| ID    | Nama Produk                | Kategori        |         Harga |  Stok | Terjual |
+--------------------------------------------------------------------------------------
+| P006  | Air Mineral 600 ml         | Minuman         |      Rp 4.000 |  200  |       0 |
+| P007  | Teh Botol 450 ml           | Minuman         |      Rp 6.000 |   90  |       0 |
+| P008  | Kopi Bubuk 200 g           | Minuman         |     Rp 28.000 |   35  |       0 |
+| P009  | Susu UHT 1 L               | Minuman         |     Rp 19.500 |    5* |       0 |
+| P010  | Jus Jeruk 1 L              | Minuman         |     Rp 24.000 |   22  |       0 |
+--------------------------------------------------------------------------------------
+  Jumlah produk: 5   (* = stok menipis, < 10 unit)
+
+=== MANAJEMEN PRODUK ===
+1. Tampilkan semua produk
+2. Cari produk berdasarkan nama
+3. Cari produk berdasarkan kategori
+4. Tambah produk baru
+5. Tambah stok produk
+0. Kembali
+Pilih menu (0-5): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!

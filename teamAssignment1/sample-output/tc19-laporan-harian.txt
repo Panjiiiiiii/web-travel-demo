@@ -1,0 +1,263 @@
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 1
+
+--- RINGKASAN PENJUALAN 2026-12-02 ---
+Jumlah transaksi        : 0
+Jumlah item terjual     : 0 unit
+Total pendapatan        : Rp 0
+Rincian per metode pembayaran:
+  (Belum ada transaksi hari ini.)
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P002
+  Mi Instan Goreng | Rp 3.500 | stok: 120 | di keranjang: 0
+Masukkan jumlah: 10
+  + Mi Instan Goreng x10 ditambahkan (total di keranjang: 10)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0001) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Mi Instan Goreng           |   10 |     Rp 3.500 |     Rp 35.000 |
+----------------------------------------------------------------------
+                                            Subtotal :     Rp 35.000
+                                              Diskon :          Rp 0
+                                               TOTAL :     Rp 35.000
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 35.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 50000
+Pembayaran berhasil! Transaksi TRX-0001 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0001
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Mi Instan Goreng
+  10 x Rp 3.500                        Rp 35.000
+------------------------------------------------
+Subtotal                               Rp 35.000
+Diskon                                      Rp 0
+TOTAL                                  Rp 35.000
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 50.000
+Kembalian   : Rp 15.000
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P018
+  Kipas Angin Meja | Rp 225.000 | stok: 12 | di keranjang: 0
+Masukkan jumlah: 1
+  + Kipas Angin Meja x1 ditambahkan (total di keranjang: 1)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0002) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Kipas Angin Meja           |    1 |   Rp 225.000 |    Rp 225.000 |
+----------------------------------------------------------------------
+                                            Subtotal :    Rp 225.000
+                                              Diskon :    -Rp 11.250
+                                               TOTAL :    Rp 213.750
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 213.750
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 2
+Masukkan nama bank: Mandiri
+Masukkan nomor referensi transfer: REF-001
+Pembayaran berhasil! Transaksi TRX-0002 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0002
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Kipas Angin Meja
+  1 x Rp 225.000                      Rp 225.000
+------------------------------------------------
+Subtotal                              Rp 225.000
+Diskon                                -Rp 11.250
+TOTAL                                 Rp 213.750
+------------------------------------------------
+Metode Bayar: Transfer
+Bank        : Mandiri
+No. Ref     : REF-001
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 2
+
+=== TRANSAKSI PENJUALAN BARU ===
+Ketik 0 atau 'selesai' pada ID produk untuk mengakhiri input item.
+Masukkan ID produk: P006
+  Air Mineral 600 ml | Rp 4.000 | stok: 200 | di keranjang: 0
+Masukkan jumlah: 5
+  + Air Mineral 600 ml x5 ditambahkan (total di keranjang: 5)
+Masukkan ID produk: 0
+
+--- KERANJANG BELANJA (TRX-0003) ---
+----------------------------------------------------------------------
+| No  | Produk                     |  Qty |        Harga |      Subtotal |
+----------------------------------------------------------------------
+| 1   | Air Mineral 600 ml         |    5 |     Rp 4.000 |     Rp 20.000 |
+----------------------------------------------------------------------
+                                            Subtotal :     Rp 20.000
+                                              Diskon :          Rp 0
+                                               TOTAL :     Rp 20.000
+Lanjutkan ke pembayaran? (y/n): y
+
+Total yang harus dibayar: Rp 20.000
+Metode pembayaran:
+  1. Tunai
+  2. Transfer
+Pilih metode pembayaran (1-2): 1
+Masukkan jumlah uang tunai (Rp): 20000
+Pembayaran berhasil! Transaksi TRX-0003 disimpan.
+
+================================================
+                TOKO RETAIL (TR)
+        Jl. Asia Afrika No. 10, Bandung
+              Telp. (022) 123-4567
+================================================
+No. Transaksi : TRX-0003
+Tanggal       : 02-12-2026 14:24:45
+------------------------------------------------
+Air Mineral 600 ml
+  5 x Rp 4.000                         Rp 20.000
+------------------------------------------------
+Subtotal                               Rp 20.000
+Diskon                                      Rp 0
+TOTAL                                  Rp 20.000
+------------------------------------------------
+Metode Bayar: Tunai
+Bayar       : Rp 20.000
+Kembalian   : Rp 0
+================================================
+         Terima kasih telah berbelanja!
+      Barang yang sudah dibeli tidak dapat
+           ditukar atau dikembalikan.
+================================================
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 3
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 1
+
+--- RINGKASAN PENJUALAN 2026-12-02 ---
+Jumlah transaksi        : 3
+Jumlah item terjual     : 16 unit
+Total pendapatan        : Rp 268.750
+Rincian per metode pembayaran:
+  - Tunai     : 2 transaksi, Rp 55.000
+  - Transfer  : 1 transaksi, Rp 213.750
+
+=== LAPORAN & ANALITIK ===
+1. Ringkasan penjualan hari ini
+2. Produk stok menipis (< 10 unit)
+3. 3 produk terlaris
+4. Riwayat semua transaksi
+0. Kembali
+Pilih menu (0-4): 0
+
+==========================================
+   SISTEM MANAJEMEN TOKO RETAIL (TR)
+              Bandung
+==========================================
+1. Manajemen Produk
+2. Transaksi Penjualan Baru
+3. Laporan & Analitik
+0. Keluar
+Pilih menu (0-3): 0
+Terima kasih telah menggunakan Sistem Toko Retail.
+Scanner ditutup. Sampai jumpa!
